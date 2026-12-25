@@ -1,6 +1,6 @@
 cask "strata" do
-  version "1.0.52"
-  sha256 "5d71c23cc58dc69cd1724850051d3678e200b90386ce9ab803ddceb221d5a513"
+  version "1.0.53"
+  sha256 "db91e2a0694bbd77c91d3a9e8f2cc793776088813b2366d2e84c35f8a36906cd"
 
   url "https://stratamaccleaner.com/downloads/Strata-#{version}.dmg"
   name "Strata"
